@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-labelledby="enemy-ai-t enemy-ai-d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="enemy-ai-t">Enemy and boss behaviour by distance</title>
+<desc id="enemy-ai-d">The enemy shoots arrows when far, runs at the player when near and swings a sword when adjacent. The boss throws a mace when far, grabs with a chain at middle range, walks toward the player when near and hits when adjacent.</desc>
+<rect width="900" height="330" fill="#f5f5f5"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#8a8d9b"/></marker></defs>
+<text x="450" y="30" font-size="16" fill="#1f2230" text-anchor="middle" font-weight="600">What the AI does as the player gets closer</text>
+<text x="450" y="50" font-size="12" fill="#8a8d9b" text-anchor="middle" font-weight="400">Bands are ordered by distance only; they are not drawn to scale.</text>
+<text x="20" y="118" font-size="14" fill="#1f2230" text-anchor="start" font-weight="600">Enemy (8 in level 1)</text>
+<rect x="194.0" y="80" width="215.33333333333334" height="60" rx="8" fill="#ffffff" stroke="#8a8d9b" stroke-width="1.4"/>
+<text x="301.6666666666667" y="107" font-size="14" fill="#1f2230" text-anchor="middle" font-weight="400">Shoots arrows</text>
+<text x="301.6666666666667" y="126" font-size="12" fill="#8a8d9b" text-anchor="middle" font-weight="400">far</text>
+<rect x="417.33333333333337" y="80" width="215.33333333333334" height="60" rx="8" fill="#ffffff" stroke="#8a8d9b" stroke-width="1.4"/>
+<text x="525.0" y="107" font-size="14" fill="#1f2230" text-anchor="middle" font-weight="400">Runs at you</text>
+<text x="525.0" y="126" font-size="12" fill="#8a8d9b" text-anchor="middle" font-weight="400">near</text>
+<rect x="640.6666666666667" y="80" width="215.33333333333334" height="60" rx="8" fill="#ffffff" stroke="#bf4520" stroke-width="2"/>
+<text x="748.3333333333334" y="107" font-size="14" fill="#bf4520" text-anchor="middle" font-weight="600">Swings sword</text>
+<text x="748.3333333333334" y="126" font-size="12" fill="#8a8d9b" text-anchor="middle" font-weight="400">adjacent</text>
+<text x="20" y="243" font-size="14" fill="#1f2230" text-anchor="start" font-weight="600">Mace knight (boss)</text>
+<rect x="194.0" y="205" width="159.5" height="60" rx="8" fill="#ffffff" stroke="#8a8d9b" stroke-width="1.4"/>
+<text x="273.75" y="232" font-size="14" fill="#1f2230" text-anchor="middle" font-weight="400">Throws mace</text>
+<text x="273.75" y="251" font-size="12" fill="#8a8d9b" text-anchor="middle" font-weight="400">far</text>
+<rect x="361.5" y="205" width="159.5" height="60" rx="8" fill="#ffffff" stroke="#8a8d9b" stroke-width="1.4"/>
+<text x="441.25" y="232" font-size="14" fill="#1f2230" text-anchor="middle" font-weight="400">Chain grab</text>
+<text x="441.25" y="251" font-size="12" fill="#8a8d9b" text-anchor="middle" font-weight="400">middle</text>
+<rect x="529.0" y="205" width="159.5" height="60" rx="8" fill="#ffffff" stroke="#8a8d9b" stroke-width="1.4"/>
+<text x="608.75" y="232" font-size="14" fill="#1f2230" text-anchor="middle" font-weight="400">Walks toward you</text>
+<text x="608.75" y="251" font-size="12" fill="#8a8d9b" text-anchor="middle" font-weight="400">near</text>
+<rect x="696.5" y="205" width="159.5" height="60" rx="8" fill="#ffffff" stroke="#bf4520" stroke-width="2"/>
+<text x="776.25" y="232" font-size="14" fill="#bf4520" text-anchor="middle" font-weight="600">Hits you</text>
+<text x="776.25" y="251" font-size="12" fill="#8a8d9b" text-anchor="middle" font-weight="400">adjacent</text>
+<text x="190" y="300" font-size="12" fill="#8a8d9b" text-anchor="start" font-weight="400">far from the player</text>
+<text x="860" y="300" font-size="12" fill="#8a8d9b" text-anchor="end" font-weight="400">right next to the player</text>
+<path d="M320,296 H690" stroke="#8a8d9b" stroke-width="1.4" marker-end="url(#a)"/>
+</svg>
